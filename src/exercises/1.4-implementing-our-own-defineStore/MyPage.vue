@@ -1,13 +1,13 @@
 <script lang="ts" setup>
 import { useCountStore } from './store'
 
-const { double, n } = useCountStore()
+const countStore = useCountStore()
 </script>
 
 <template>
   <p>
-    Count: <span data-test="count">{{ n }}</span
-    >. {{ n }} x 2 = <span data-test="double">{{ double }}</span>
+    Count: <span data-test="count">{{ countStore.n }}</span
+    >. {{ countStore.n }} x 2 = <span data-test="double">{{ countStore.double }}</span>
   </p>
-  <button data-test="increment" @click="n++">Increment ({{ n }})</button>
+  <button data-test="increment" @click="countStore.n++">Increment ({{ countStore.n }})</button>
 </template>
