@@ -9,6 +9,7 @@ export const useDangoShop = defineStore('2.3.1 store-state',()=>{
  /* function reset() {
     cartAmount.value = 0
   } */
+  // const double =computed(()=>n.value*2)
 
    return {cartAmount}
   
